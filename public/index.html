@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini PointOne · captured work to compliant time</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">.1</span>
+      <div>
+        <h1>Mini PointOne</h1>
+        <p class="sub">Captured work → compliant time entries → firm intelligence</p>
+      </div>
+    </div>
+    <div class="controls">
+      <span id="who" class="who"></span>
+      <label class="switch" title="Use Claude to extract guideline rules and write narratives. Off = offline engine.">
+        <input type="checkbox" id="ai-toggle">
+        <span class="track"><span class="thumb"></span></span>
+        <span>AI drafting</span>
+      </label>
+      <button id="rerun" class="btn">Re-capture day</button>
+    </div>
+  </header>
+
+  <div id="engine-note" class="engine-note" hidden></div>
+
+  <section class="kpis" id="kpis" aria-label="Today at a glance"></section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="time" aria-selected="true">Time</button>
+    <button role="tab" data-tab="capture">Capture</button>
+    <button role="tab" data-tab="rules">Rules</button>
+    <button role="tab" data-tab="intel">Intelligence</button>
+  </nav>
+
+  <main>
+    <section id="tab-time" class="tab" role="tabpanel"></section>
+    <section id="tab-capture" class="tab" role="tabpanel" hidden></section>
+    <section id="tab-rules" class="tab" role="tabpanel" hidden></section>
+    <section id="tab-intel" class="tab" role="tabpanel" hidden></section>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "mini-pointone",
+  "version": "0.1.0",
+  "description": "Captured work -> compliant time entries -> firm intelligence. A working sketch of PointOne Time + Rules + Review + Intelligence.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
